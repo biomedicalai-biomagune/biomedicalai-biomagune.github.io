@@ -1,0 +1,49 @@
+---
+layout: default
+---
+{% assign line = page.line %}
+<article class="line-page">
+  <p class="crumb"><a href="{{ '/research/' | relative_url }}">Research</a></p>
+  <h1 class="page-title">{{ page.title }}</h1>
+  <p class="lead">{{ page.lead }}</p>
+
+  <figure class="banner{% if page.banner_dark %} dark-bg{% endif %}">
+    <img src="{{ page.image | relative_url }}" alt="{{ page.image_alt }}">
+    {% if page.credit %}<figcaption>{{ page.credit }}</figcaption>{% endif %}
+  </figure>
+
+  <div class="line-grid">
+    <div class="prose">
+{{ content }}
+    </div>
+    <aside class="side">
+      <h2>Topics</h2>
+      <ul class="topics">
+        {% for t in page.topics %}<li>{{ t }}</li>{% endfor %}
+      </ul>
+      {% assign shown = 0 %}
+      <h2>People</h2>
+      <ul class="mini-people">
+        <li><a href="{{ '/people/' | relative_url }}">{{ site.data.people.pi.name }}</a></li>
+        {% for s in site.data.people.phd %}{% if s.lines contains line %}<li><a href="{{ '/people/' | relative_url }}">{{ s.name }}</a> <span>{{ s.topic }}</span></li>{% endif %}{% endfor %}
+      </ul>
+    </aside>
+  </div>
+
+  <section class="block">
+    <h2>Key publications</h2>
+    <ul class="pubs">
+      {% for key in page.pubs %}{% for pub in site.data.publications %}{% if pub.key == key %}{% assign p = pub %}{% include pub.html %}{% endif %}{% endfor %}{% endfor %}
+    </ul>
+    <p class="more"><a href="{{ '/publications/' | relative_url }}?line={{ line }}">All {{ page.short }} publications</a></p>
+  </section>
+
+  <nav class="other-lines block" aria-label="Other research lines">
+    <h2>Other research lines</h2>
+    <ul class="tiles small-tiles">
+      {% for r in site.data.research %}{% if r.slug != line %}
+      <li><a href="{{ '/research/' | append: r.slug | append: '/' | relative_url }}"><img src="{{ r.tile | relative_url }}" alt="" loading="lazy"><span class="tile-title">{{ r.title }}</span></a></li>
+      {% endif %}{% endfor %}
+    </ul>
+  </nav>
+</article>

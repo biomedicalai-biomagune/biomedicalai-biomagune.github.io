@@ -1,0 +1,23 @@
+# News, newest first. "date" is YYYY-MM (or YYYY when the month is unknown); "text" can hold HTML links.
+# Items marked CHECK need their month confirmed.
+
+- date: 2026-12
+  text: "The Biomedical AI Lab starts at CIC biomaGUNE in Donostia-San Sebastián, led by Adrian Galdran."
+
+- date: 2026-10  # CHECK month
+  text: "Our OCULAR paper on large-scale retinal artery/vein segmentation, led by Gonzalo Plaza, received the Best Oral Paper award at the MICCAI 2026 OMIA workshop, and we ranked third in the GAVE2 artery/vein segmentation challenge."
+
+- date: 2026-09
+  text: "The results of the PUMA challenge on immune cells in melanoma were published in <i>Medical Image Analysis</i>; our team ranked third overall in track 2."
+
+- date: 2026  # CHECK month
+  text: "Meritxell Riera-Marín defended her PhD thesis on calibration and uncertainty in multi-rater segmentation. Congratulations, Dr Riera-Marín!"
+
+- date: 2026  # CHECK month
+  text: "Fourth edition of our <a href=\"https://sites.google.com/view/uqinmia-miccai-2026\">MICCAI tutorial on uncertainty quantification in medical image analysis</a>."
+
+- date: 2026-01
+  text: "We released a public multi-rater abdominal CT dataset for calibration and uncertainty analysis, published in <i>Scientific Data</i>."
+
+- date: 2025-09  # CHECK month
+  text: "Itsaso Vitoria presented our <a href=\"https://proceedings.mlr.press/v316/vitoria26a.html\">benchmark of foundation model encoders for histopathological image segmentation</a> at the MICCAI 2025 Workshop on Computational Pathology."

@@ -1,0 +1,56 @@
+---
+layout: default
+body_class: home
+---
+<section class="hero" aria-labelledby="lab-name">
+  <h1 id="lab-name" class="lockup">{{ site.lab_name }}<span>@ {{ site.host_name }}</span></h1>
+  <p class="lead">We develop AI methods to understand complex biomedical images at scale: measuring automatically, objectively and reproducibly what experts usually estimate by eye.</p>
+</section>
+
+<ul class="tiles" aria-label="Research lines">
+  {% for r in site.data.research %}
+  <li>
+    <a href="{{ '/research/' | append: r.slug | append: '/' | relative_url }}">
+      <img src="{{ r.tile | relative_url }}" alt="{{ r.tile_alt }}" width="720" height="720">
+      <span class="tile-title">{{ r.title }}</span>
+    </a>
+    <p>{{ r.blurb }}</p>
+  </li>
+  {% endfor %}
+</ul>
+
+<section class="block intro" aria-labelledby="about-h">
+  <h2 id="about-h">About the lab</h2>
+  <div class="prose">
+    <p>Hospitals and laboratories produce far more images than specialists can analyse in detail, and much of the information they contain is either lost or reduced to visual assessments that vary from one expert to another. We design specialised AI models that turn these images into reliable measurements, across radiology, microscopy and ophthalmology.</p>
+    <p>Across all three lines, we focus on what it takes for AI tools to be used in a hospital or a laboratory: knowing when models may fail, measuring the uncertainty of their predictions, and benchmarking them rigorously under realistic conditions. We strive for open and reproducible research, sharing our models, data and code with the community.</p>
+    <p>The lab is part of <a href="{{ site.host_url }}">CIC biomaGUNE</a> in Donostia-San Sebastián, and its radiology and microscopy lines co-design AI tools with the centre’s imaging and microscopy groups.</p>
+  </div>
+</section>
+
+<div class="two-col">
+  <section class="block" aria-labelledby="news-h">
+    <h2 id="news-h">News</h2>
+    <ul class="news">
+      {% for n in site.data.news limit: 4 %}{% assign item = n %}{% include news_item.html %}{% endfor %}
+    </ul>
+    <p class="more"><a href="{{ '/news/' | relative_url }}">All news</a></p>
+  </section>
+
+  <section class="block" aria-labelledby="team-h">
+    <h2 id="team-h">Team</h2>
+    <ul class="faces">
+      {% assign person = site.data.people.pi %}{% include face.html %}
+      {% for s in site.data.people.phd %}{% assign person = s %}{% include face.html %}{% endfor %}
+    </ul>
+    <p class="more"><a href="{{ '/people/' | relative_url }}">Meet the team</a><a href="{{ '/join/' | relative_url }}">Join us</a></p>
+  </section>
+</div>
+
+<section class="block" aria-labelledby="pubs-h">
+  <h2 id="pubs-h">Selected publications</h2>
+  <ul class="pubs">
+    {% for pub in site.data.publications %}{% if pub.selected %}{% assign p = pub %}{% include pub.html %}{% endif %}{% endfor %}
+  </ul>
+  <p class="more"><a href="{{ '/publications/' | relative_url }}">All publications</a></p>
+</section>

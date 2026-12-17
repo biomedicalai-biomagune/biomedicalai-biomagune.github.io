@@ -1,0 +1,9 @@
+---
+layout: default
+title: News
+permalink: /news/
+---
+<h1 class="page-title">News</h1>
+<ul class="news">
+  {% for n in site.data.news %}{% assign item = n %}{% include news_item.html %}{% endfor %}
+</ul>

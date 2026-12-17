@@ -1,0 +1,4 @@
+{% comment %}One news entry. Assign the entry to "item" before including this file.{% endcomment %}
+{% assign d = item.date | append: '' %}{% assign dp = d | split: '-' %}
+{% if dp.size > 1 %}{% assign months = 'Jan,Feb,Mar,Apr,May,Jun,Jul,Aug,Sep,Oct,Nov,Dec' | split: ',' %}{% assign mi = dp[1] | plus: 0 | minus: 1 %}{% assign label = months[mi] | append: ' ' | append: dp[0] %}{% else %}{% assign label = d %}{% endif %}
+<li><time datetime="{{ d }}">{{ label }}</time><p>{{ item.text }}</p></li>

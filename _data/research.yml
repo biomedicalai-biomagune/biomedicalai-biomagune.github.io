@@ -1,0 +1,17 @@
+# The three research lines. "slug" must match the page in research/ and the tags used in
+# publications.yml and people.yml.
+- slug: radiology
+  title: AI for radiology
+  tile: /assets/img/tiles/radiology.jpg
+  tile_alt: "Circle of Willis arteries in an MR angiography projection"
+  blurb: "Segmentation of organs, lesions and vessels in CT, MRI and PET, from patients to preclinical models."
+- slug: microscopy
+  title: AI for microscopy
+  tile: /assets/img/tiles/microscopy.jpg
+  tile_alt: "Melanoma tissue with tumour, stroma and epidermis segmented by one of our models"
+  blurb: "Reliable measurements from whole-slide histopathology and other microscopy images."
+- slug: ophthalmology
+  title: AI for ophthalmology
+  tile: /assets/img/tiles/ophthalmology.jpg
+  tile_alt: "Retinal fundus image with arteries in red and veins in blue"
+  blurb: "Retinal image analysis for retinopathy of prematurity, diabetic retinopathy and glaucoma."

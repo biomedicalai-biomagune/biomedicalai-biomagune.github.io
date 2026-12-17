@@ -1,0 +1,28 @@
+---
+layout: default
+title: Publications
+permalink: /publications/
+---
+<h1 class="page-title">Publications</h1>
+<p class="lead">A selection of our recent work. The full list is on <a href="{{ site.data.people.pi.links.scholar }}">Google Scholar</a>.</p>
+
+<div class="filters" role="group" aria-label="Filter by research line">
+  <button type="button" data-filter="all" aria-pressed="true">All</button>
+  {% for r in site.data.research %}<button type="button" data-filter="{{ r.slug }}" aria-pressed="false">{{ r.title | remove: 'AI for ' | capitalize }}</button>{% endfor %}
+  <button type="button" data-filter="benchmarking" aria-pressed="false">Benchmarking</button>
+</div>
+
+<div class="pub-list">
+{% assign current = '' %}
+{% for pub in site.data.publications %}
+  {% assign y = pub.year | append: '' %}
+  {% if y != current %}
+    {% unless forloop.first %}</ul></section>{% endunless %}
+    <section class="year-group"><h2 class="year-h">{{ y }}</h2><ul class="pubs no-year">
+    {% assign current = y %}
+  {% endif %}
+  {% assign p = pub %}{% include pub.html %}
+  {% if forloop.last %}</ul></section>{% endif %}
+{% endfor %}
+</div>
+<p class="empty" hidden>No publications in this category yet.</p>

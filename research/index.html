@@ -1,0 +1,27 @@
+---
+layout: default
+title: Research
+permalink: /research/
+---
+<h1 class="page-title">Research</h1>
+<p class="lead">Our research is organised around three application lines, with a transversal focus on rigorous benchmarking of biomedical AI models: understanding their performance, reliability and uncertainty.</p>
+
+<ul class="lines-list">
+  {% for r in site.data.research %}
+  <li>
+    <a class="thumb" href="{{ '/research/' | append: r.slug | append: '/' | relative_url }}"><img src="{{ r.tile | relative_url }}" alt="{{ r.tile_alt }}" width="720" height="720" loading="lazy"></a>
+    <div>
+      <h2><a href="{{ '/research/' | append: r.slug | append: '/' | relative_url }}">{{ r.title }}</a></h2>
+      <p>{{ r.blurb }}</p>
+    </div>
+  </li>
+  {% endfor %}
+</ul>
+
+<section class="block" aria-labelledby="bench-h">
+  <h2 id="bench-h">Benchmarking, reliability and uncertainty</h2>
+  <div class="prose">
+    <p>A model that performs well on its training data can still fail on images from another hospital, scanner or laboratory, and it rarely says so. In every line we study how to evaluate AI models under realistic conditions, how to estimate the uncertainty of their predictions, and how to account for the disagreement between the experts who annotate the data.</p>
+    <p>We co-organise and take part in international challenges, release datasets, and contributed to the <a href="https://doi.org/10.1038/s41592-023-02151-z">Metrics Reloaded</a> recommendations for image analysis validation. Adrian Galdran is a board member of the <a href="https://miccai.org/index.php/special-interest-groups/challenges/">MICCAI Special Interest Group on Biomedical Image Analysis Challenges</a>. We also teach these topics in our <a href="https://sites.google.com/view/uqinmia-miccai-2026">MICCAI tutorial on uncertainty quantification</a>.</p>
+  </div>
+</section>

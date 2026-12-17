@@ -1,0 +1,45 @@
+# Datasets, code and teaching material. "links" is a list of {label, url}.
+
+- group: Datasets and models
+  items:
+    - name: OCULAR
+      text: "The largest public collection of fundus images annotated for retinal arteries and veins, together with OCULAR-Net, a segmentation model that preserves clinically meaningful vascular biomarkers."
+      links:
+        - label: Paper
+          url: https://papers.miccai.org/miccai-2026-sat/OMIA_030.html
+        # CHECK: add the data and code links once they are public
+    - name: Multi-rater abdominal CT dataset
+      text: "Abdominal CT scans in which the pancreas, kidneys and liver were delineated by three radiologists, for studying calibration and uncertainty in segmentation."
+      links:
+        - label: Paper
+          url: https://doi.org/10.1038/s41597-025-06473-9
+        - label: Data on Zenodo
+          url: https://zenodo.org/records/13767408  # CHECK: is this the record described in the Sci Data paper?
+
+- group: Challenges
+  items:
+    - name: CURVAS
+      text: "A MICCAI challenge in which multi-organ segmentation models are assessed on accuracy and on whether their uncertainty reflects the disagreement between radiologists."
+      links:
+        - label: Challenge website
+          url: https://curvas.grand-challenge.org/
+        - label: Results paper
+          url: https://doi.org/10.1016/j.compbiomed.2025.111024
+
+- group: Teaching
+  items:
+    - name: Uncertainty quantification in medical image analysis
+      text: "Our MICCAI tutorial on uncertainty quantification, calibration and conformal prediction, now in its fourth edition."
+      links:
+        - label: 2026 edition
+          url: https://sites.google.com/view/uqinmia-miccai-2026
+
+- group: Code
+  items:
+    - name: Lab GitHub
+      text: "Code released with our papers."
+      links:
+        - label: github.com/biomedicalai-biomagune
+          url: https://github.com/biomedicalai-biomagune
+        - label: github.com/agaldran
+          url: https://github.com/agaldran

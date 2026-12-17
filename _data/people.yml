@@ -1,0 +1,73 @@
+# People shown on the People page and on the research pages.
+#
+# Fields:
+#   name       full name as displayed
+#   pub_name   how the name appears in author lists (it is shown in bold in publications)
+#   photo      file in assets/img/people/ (square, at least 400x400 px). Leave it out to show initials.
+#   topic      one line on what the person works on
+#   lines      research lines (radiology, microscopy, ophthalmology); used on the research pages
+#   home       institution(s)
+#   cosup      co-supervisors (PhD students)
+#   links      optional: scholar, orcid, github, linkedin, website
+#   year       year of graduation (alumni)
+
+pi:
+  name: Adrian Galdran
+  pub_name: A. Galdran
+  photo: adrian_galdran.jpg
+  role: Group Leader
+  subrole: Ikerbasque Research Fellow and Ramón y Cajal researcher
+  bio: >-
+    Adrian obtained his PhD in Mathematics from the University of the Basque Country (UPV/EHU) and
+    worked at INESC TEC, ÉTS Montréal, Bournemouth University, the University of Adelaide and
+    Universitat Pompeu Fabra as a Marie Skłodowska-Curie Global Fellow, the Computer Vision Center
+    and Tecnalia, before starting the Biomedical AI Lab at CIC biomaGUNE in December 2026. He leads
+    the MICCAI tutorial on uncertainty quantification for medical image analysis and is a founding
+    member of the MICCAI Special Interest Group on Ophthalmic Image Analysis.
+  links:
+    website: https://agaldran.github.io/
+    scholar: https://scholar.google.com/citations?user=VKx-rswAAAAJ
+    orcid: https://orcid.org/0000-0002-5992-1520
+    github: https://github.com/agaldran
+    linkedin: https://www.linkedin.com/in/adriangaldran
+
+phd:
+  - name: Gonzalo Plaza
+    pub_name: G. Plaza
+    topic: AI for retinopathy of prematurity
+    lines: [ophthalmology]
+    home: Universitat Pompeu Fabra
+    cosup: Oscar Camara (UPF) and Arnau Valls (Hospital Sant Joan de Déu)
+  - name: Itsaso Vitoria
+    pub_name: I. Vitoria
+    topic: Foundation models for histopathology
+    lines: [microscopy]
+    home: Tecnalia and University of the Basque Country (UPV/EHU)
+    cosup: Ignacio Arganda-Carreras (UPV/EHU) and Cristina López (Tecnalia)
+  - name: César Acebes
+    pub_name: C. Acebes
+    topic: Clinically meaningful segmentation of vascular structures in CT
+    lines: [radiology]
+    home: Universitat Pompeu Fabra
+    cosup: Oscar Camara (UPF)
+  - name: Sebastián Acebal
+    pub_name: S. Acebal
+    topic: Segmentation models for preclinical PET, CT and MRI
+    lines: [radiology]
+    home: CIC biomaGUNE
+    cosup: Jordi Llop (CIC biomaGUNE)
+
+alumni:
+  - name: Meritxell Riera-Marín
+    pub_name: M. Riera-Marín
+    degree: PhD
+    year: 2026
+    topic: Calibration and uncertainty in multi-rater segmentation
+    home: Universitat Pompeu Fabra and Sycai Medical
+    cosup: Miguel Ángel González Ballester (UPF) and Javier García (Sycai Medical)
+
+# Collaborators: add entries like the one below and the section appears on the People page.
+# - name: Jane Doe
+#   affiliation: Hospital X
+#   url: https://example.org
+collaborators: []

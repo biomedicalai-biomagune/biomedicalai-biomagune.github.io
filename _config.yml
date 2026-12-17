@@ -1,0 +1,25 @@
+# Site settings. After editing this file, restart any local preview (it is not reloaded automatically).
+title: "Biomedical AI Lab @ CIC biomaGUNE"
+lab_name: "Biomedical AI Lab"
+host_name: "CIC biomaGUNE"
+description: "The Biomedical AI Lab at CIC biomaGUNE develops AI methods to understand complex biomedical images at scale, in radiology, microscopy and ophthalmology."
+url: "https://biomedicalai-biomagune.github.io"
+baseurl: ""
+
+# Contact. The email address is assembled in the browser so simple scrapers do not pick it up.
+email_user: "agaldran"
+email_domain: "cicbiomagune.es"
+address: "CIC biomaGUNE, Paseo de Miramón 194, 20014 Donostia-San Sebastián, Spain"
+github_org: "https://github.com/biomedicalai-biomagune"
+host_url: "https://www.cicbiomagune.es"
+
+markdown: kramdown
+kramdown:
+  input: GFM
+permalink: pretty
+
+exclude:
+  - README.md
+  - Gemfile
+  - Gemfile.lock
+  - vendor

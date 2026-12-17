@@ -1,0 +1,44 @@
+---
+layout: default
+title: People
+permalink: /people/
+---
+<h1 class="page-title">People</h1>
+
+{% assign pi = site.data.people.pi %}
+<section class="pi" aria-labelledby="pi-h">
+  <img class="pi-photo" src="{{ '/assets/img/people/' | append: pi.photo | relative_url }}" alt="Portrait of {{ pi.name }}" width="800" height="800">
+  <div>
+    <h2 id="pi-h">{{ pi.name }}</h2>
+    <p class="role">{{ pi.role }}<span>{{ pi.subrole }}</span></p>
+    <p>{{ pi.bio }}</p>
+    <p class="plinks">{% if pi.links.website %}<a href="{{ pi.links.website }}">Website</a>{% endif %}{% if pi.links.scholar %}<a href="{{ pi.links.scholar }}">Google Scholar</a>{% endif %}{% if pi.links.orcid %}<a href="{{ pi.links.orcid }}">ORCID</a>{% endif %}{% if pi.links.github %}<a href="{{ pi.links.github }}">GitHub</a>{% endif %}{% if pi.links.linkedin %}<a href="{{ pi.links.linkedin }}">LinkedIn</a>{% endif %}</p>
+  </div>
+</section>
+
+<section class="block" aria-labelledby="phd-h">
+  <h2 id="phd-h">PhD students</h2>
+  <ul class="people">
+    {% for s in site.data.people.phd %}{% assign person = s %}{% include person_card.html %}{% endfor %}
+  </ul>
+</section>
+
+{% if site.data.people.alumni.size > 0 %}
+<section class="block" aria-labelledby="alumni-h">
+  <h2 id="alumni-h">Alumni</h2>
+  <ul class="people">
+    {% for s in site.data.people.alumni %}{% assign person = s %}{% include person_card.html %}{% endfor %}
+  </ul>
+</section>
+{% endif %}
+
+{% if site.data.people.collaborators.size > 0 %}
+<section class="block" aria-labelledby="collab-h">
+  <h2 id="collab-h">Collaborators</h2>
+  <ul class="collab">
+    {% for c in site.data.people.collaborators %}<li>{% if c.url %}<a href="{{ c.url }}">{{ c.name }}</a>{% else %}{{ c.name }}{% endif %}<span>{{ c.affiliation }}</span></li>{% endfor %}
+  </ul>
+</section>
+{% endif %}
+
+<p class="cta">Open positions, when we have them, are announced on the <a href="{{ '/join/' | relative_url }}">Join us</a> page.</p>

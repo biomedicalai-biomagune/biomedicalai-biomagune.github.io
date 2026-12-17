@@ -1,0 +1,17 @@
+<footer id="contact" class="wrap">
+  <div class="inner">
+    <div class="foot-grid">
+      <div>
+        <p class="foot-name">{{ site.lab_name }}<span>@ {{ site.host_name }}</span></p>
+        <p class="small">{{ site.address }}</p>
+      </div>
+      <ul class="links">
+        <li><a class="email" data-u="{{ site.email_user }}" data-d="{{ site.email_domain }}" href="{{ '/join/' | relative_url }}">{{ site.email_user }} [at] {{ site.email_domain | replace: '.', ' [dot] ' }}</a></li>
+        <li><a href="{{ site.host_url }}">CIC biomaGUNE</a></li>
+        <li><a href="{{ site.github_org }}">GitHub</a></li>
+      </ul>
+    </div>
+    <p class="small">© {{ site.time | date: '%Y' }} {{ site.lab_name }}</p>
+  </div>
+</footer>
+<script src="{{ '/assets/js/site.js' | relative_url }}"></script>

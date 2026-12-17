@@ -1,0 +1,22 @@
+---
+layout: default
+title: Resources
+permalink: /resources/
+---
+<h1 class="page-title">Resources</h1>
+<p class="lead">Datasets, models, code and teaching material that we share with the community.</p>
+
+{% for g in site.data.resources %}
+<section class="block" aria-label="{{ g.group }}">
+  <h2>{{ g.group }}</h2>
+  <ul class="resources">
+    {% for it in g.items %}
+    <li>
+      <h3>{{ it.name }}</h3>
+      <p>{{ it.text }}</p>
+      <p class="rlinks">{% for l in it.links %}<a href="{{ l.url }}">{{ l.label }}</a>{% endfor %}</p>
+    </li>
+    {% endfor %}
+  </ul>
+</section>
+{% endfor %}

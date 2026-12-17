@@ -1,0 +1,7 @@
+{% comment %}One publication. Assign the entry to "p" before including this file.{% endcomment %}
+{% assign authors = p.authors %}
+{% assign pi_b = '<b>' | append: site.data.people.pi.pub_name | append: '</b>' %}
+{% assign authors = authors | replace: site.data.people.pi.pub_name, pi_b %}
+{% for m in site.data.people.phd %}{% assign mb = '<b>' | append: m.pub_name | append: '</b>' %}{% assign authors = authors | replace: m.pub_name, mb %}{% endfor %}
+{% for m in site.data.people.alumni %}{% assign mb = '<b>' | append: m.pub_name | append: '</b>' %}{% assign authors = authors | replace: m.pub_name, mb %}{% endfor %}
+<li data-tags="{{ p.tags | join: ' ' }}"><span class="year">{{ p.year }}</span><div><span class="title"><a href="{{ p.url }}">{{ p.title }}</a></span><span class="authors">{{ authors }}</span><span class="venue">{{ p.venue }}{% if p.award %} <span class="award">{{ p.award }}</span>{% endif %}</span></div></li>

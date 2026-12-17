@@ -1,0 +1,161 @@
+# Publications, newest first. To add one, copy an entry and edit it.
+#
+# Fields:
+#   key       short unique id; research pages list their key publications by key
+#   year, title, authors, venue, url
+#   tags      research lines (radiology, microscopy, ophthalmology) and/or benchmarking;
+#             used by the filter on the Publications page
+#   award     optional, shown next to the venue
+#   selected  true to show it on the home page
+# Group members' names (pub_name in people.yml) are shown in bold automatically.
+
+- key: puma
+  year: 2027
+  title: "Associations between spatial distribution of immune cell subsets and clinical outcomes in patients with advanced melanoma treated with immune checkpoint inhibitors: results from the PUMA challenge"
+  authors: "M. Schuiveling, …, A. Galdran, …, M. Veta"
+  venue: "Medical Image Analysis"
+  url: https://doi.org/10.1016/j.media.2026.104334
+  tags: [microscopy, benchmarking]
+  selected: true
+
+- key: ocular
+  year: 2026
+  title: "Beyond Dice: Clinically Meaningful Large-Scale Retinal Artery/Vein Segmentation"
+  authors: "G. Plaza, M. Sánchez, A. Serra-Castanera, A. Valls-Esteve, C. Mata, O. Camara, A. Galdran"
+  venue: "MICCAI Workshops (OMIA)"
+  url: https://papers.miccai.org/miccai-2026-sat/OMIA_030.html
+  tags: [ophthalmology]
+  award: "Best Oral Paper award"
+  selected: true
+
+- key: topcow
+  year: 2026
+  title: "The TopCoW Challenge: Topology-Aware Circle of Willis Segmentation for CT and MR Angiography"
+  authors: "K. Yang, …, A. Galdran, …, B. Menze"
+  venue: "NEJM AI"
+  url: https://doi.org/10.1056/AIdbp2500994
+  tags: [radiology, benchmarking]
+  selected: true
+
+- key: autopet
+  year: 2026
+  title: "AutoPET Challenge on Fully Automated Lesion Segmentation in Oncologic PET/CT Imaging, Part 2: Domain Generalization"
+  authors: "J. Dexl, …, A. Galdran, …, T. Küstner"
+  venue: "Journal of Nuclear Medicine"
+  url: https://doi.org/10.2967/jnumed.125.270260
+  tags: [radiology, benchmarking]
+
+- key: justraigs
+  year: 2026
+  title: "JustRAIGS: Justified Referral in AI Glaucoma Screening Challenge"
+  authors: "Y. Madadi, …, A. Galdran, S. Yousefi"
+  venue: "IEEE Transactions on Medical Imaging"
+  url: https://doi.org/10.1109/TMI.2025.3596874
+  tags: [ophthalmology, benchmarking]
+
+- key: multirater-ct
+  year: 2026
+  title: "A MultiRater MultiOrgan Abdominal CT Dataset for Calibration Analysis and Uncertainty Modeling in Segmentation"
+  authors: "M. Riera-Marín, …, A. Galdran, M. A. González Ballester"
+  venue: "Scientific Data"
+  url: https://doi.org/10.1038/s41597-025-06473-9
+  tags: [radiology, benchmarking]
+  selected: true
+
+- key: synthetic-xai
+  year: 2026
+  title: "Does Synthetic Image Generation Improve Explainability? A Concept-Based Case Study in Histopathology"
+  authors: "P. A. Moreno-Sánchez, I. Vitoria, C. López-Saratxaga, L. Benito-Del-Valle, A. Galdran"
+  venue: "IEEE CBMS"
+  url: https://doi.org/10.1109/CBMS69103.2026.00089
+  tags: [microscopy]
+
+- key: fm-encoders
+  year: 2025
+  title: "A Benchmark of Foundation Model Encoders for Histopathological Image Segmentation"
+  authors: "I. Vitoria, …, I. Arganda-Carreras, A. Galdran"
+  venue: "MICCAI Workshop on Computational Pathology (PMLR 316)"
+  url: https://proceedings.mlr.press/v316/vitoria26a.html
+  tags: [microscopy, benchmarking]
+  selected: true
+
+- key: curvas
+  year: 2025
+  title: "Calibration and Uncertainty for multiRater Volume Assessment in multiorgan Segmentation (CURVAS) challenge results"
+  authors: "M. Riera-Marín, …, A. Galdran"
+  venue: "Computers in Biology and Medicine"
+  url: https://doi.org/10.1016/j.compbiomed.2025.111024
+  tags: [radiology, benchmarking]
+  selected: true
+
+- key: ldct
+  year: 2025
+  title: "Low-dose computed tomography perceptual image quality assessment"
+  authors: "W. Lee, F. Wagner, A. Galdran, …, J.-H. Choi"
+  venue: "Medical Image Analysis"
+  url: https://doi.org/10.1016/j.media.2024.103343
+  tags: [radiology, benchmarking]
+
+- key: metrics-reloaded
+  year: 2024
+  title: "Metrics Reloaded: Recommendations for image analysis validation"
+  authors: "L. Maier-Hein, …, A. Galdran, …, P. Jäger"
+  venue: "Nature Methods"
+  url: https://doi.org/10.1038/s41592-023-02151-z
+  tags: [benchmarking]
+
+- key: clce
+  year: 2024
+  title: "The Centerline-Cross Entropy Loss for Vessel-Like Structure Segmentation: Better Topology Consistency Without Sacrificing Accuracy"
+  authors: "C. Acebes, A. H. Moustafa, O. Camara, A. Galdran"
+  venue: "MICCAI"
+  url: https://doi.org/10.1007/978-3-031-72111-3_67
+  tags: [radiology]
+
+- key: glomeruli
+  year: 2024
+  title: "Glomeruli Segmentation in Whole-Slide Images: Is Better Local Performance Always Better?"
+  authors: "M. Sánchez, …, A. Galdran"
+  venue: "MICCAI Workshops"
+  url: https://doi.org/10.1007/978-3-031-77786-8_21
+  tags: [microscopy]
+
+- key: dme
+  year: 2024
+  title: "Calibrated Models for DME Progression Prediction from Ultra-Wide Field Retinal Images"
+  authors: "A. Galdran"
+  venue: "MICCAI Workshops"
+  url: https://doi.org/10.1007/978-3-031-86651-7_5
+  tags: [ophthalmology]
+
+- key: open-set
+  year: 2022
+  title: "Test Time Transform Prediction for Open Set Histopathological Image Recognition"
+  authors: "A. Galdran, K. J. Hewitt, N. L. Ghaffari, J. N. Kather, G. Carneiro, M. A. González Ballester"
+  venue: "MICCAI"
+  url: https://doi.org/10.1007/978-3-031-16434-7_26
+  tags: [microscopy]
+
+- key: deepdrid
+  year: 2022
+  title: "DeepDRiD: Diabetic Retinopathy Grading and Image Quality Estimation Challenge"
+  authors: "R. Liu, …, A. Galdran, P. Zhang"
+  venue: "Patterns"
+  url: https://doi.org/10.1016/j.patter.2022.100512
+  tags: [ophthalmology, benchmarking]
+
+- key: vessels
+  year: 2022
+  title: "State-of-the-art retinal vessel segmentation with minimalistic models"
+  authors: "A. Galdran, A. Anjos, J. Dolz, H. Chakor, H. Lombaert, I. Ben Ayed"
+  venue: "Scientific Reports"
+  url: https://doi.org/10.1038/s41598-022-09675-y
+  tags: [ophthalmology]
+
+- key: cost-sensitive
+  year: 2020
+  title: "Cost-Sensitive Regularization for Diabetic Retinopathy Grading from Eye Fundus Images"
+  authors: "A. Galdran, J. Dolz, H. Chakor, H. Lombaert, I. Ben Ayed"
+  venue: "MICCAI"
+  url: https://doi.org/10.1007/978-3-030-59722-1_64
+  tags: [ophthalmology]

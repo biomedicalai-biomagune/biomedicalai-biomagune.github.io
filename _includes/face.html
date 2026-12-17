@@ -1,0 +1,4 @@
+{% comment %}Small round face with name, for the home page. Assign the entry to "person" first.{% endcomment %}
+{% assign parts = person.name | split: ' ' %}
+{% assign initials = parts.first | slice: 0 %}{% assign last = parts.last | slice: 0 %}{% assign initials = initials | append: last %}
+<li><a href="{{ '/people/' | relative_url }}">{% if person.photo %}<img class="face" src="{{ '/assets/img/people/' | append: person.photo | relative_url }}" alt="" width="400" height="400" loading="lazy">{% else %}<span class="face initials" aria-hidden="true">{{ initials }}</span>{% endif %}<span class="fname">{{ person.name }}</span></a></li>
