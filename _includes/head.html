@@ -7,7 +7,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Spectral:ital,wght@0,300;0,400;0,600;1,400&display=swap" rel="stylesheet">
 <script>
-  // Apply the saved theme before the page paints (light by default).
-  try { var t = localStorage.getItem('theme'); if (t === 'dark' || t === 'light') document.documentElement.setAttribute('data-theme', t); } catch (e) {}
+  // Apply the theme before the page paints: dark by default, or the visitor's saved choice.
+  (function () { var t = 'dark'; try { if (localStorage.getItem('theme') === 'light') t = 'light'; } catch (e) {} document.documentElement.setAttribute('data-theme', t); })();
 </script>
 <link rel="stylesheet" href="{{ '/assets/css/main.css' | relative_url }}">
