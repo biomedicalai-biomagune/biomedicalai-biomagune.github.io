@@ -1,5 +1,5 @@
 <header class="bar wrap">
-  <a class="brand" href="{{ '/' | relative_url }}">{{ site.lab_name }}</a>
+  <a class="brand" href="{{ '/' | relative_url }}">{{ site.lab_name }} <span>@ {{ site.host_name }}</span></a>
   <nav aria-label="Main">
     <ul>
       {% for item in site.data.nav %}

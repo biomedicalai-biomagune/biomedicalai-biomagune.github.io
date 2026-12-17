@@ -8,7 +8,7 @@
 - slug: microscopy
   title: AI for microscopy
   tile: /assets/img/tiles/microscopy.jpg
-  tile_alt: "Melanoma tissue with tumour, stroma and epidermis segmented by one of our models"
+  tile_alt: "Melanoma tissue next to its segmentation into tumour, stroma and epidermis"
   blurb: "Reliable measurements from whole-slide histopathology and other microscopy images."
 - slug: ophthalmology
   title: AI for ophthalmology
